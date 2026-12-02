@@ -6,7 +6,7 @@
 
 [View this bounty on make.fun](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7)
 
-Entry: a one-line horoscope for a programmer (128 characters, under the 160-character cap).
+Entry: a one-line horoscope for a programmer (130 characters, under the 160-character cap).
 
 ## Run it
 
